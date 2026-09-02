@@ -1,7 +1,7 @@
 # Autômatos — 01 · Introdução e Conceitos Fundamentais
 
-> Fonte: `Aula_1_-_Introdução_e_Conceitos_Fundamentais.txt` (decks "Conceitos Fundamentais" e "Conceitos Básicos de Linguagens (Unidade I)", Prof. Dr. Diego Abreu)
-> Escopo: panorama da disciplina (ciência × engenharia × tecnologia, ciência da computação), motivação (autômatos, regex, compiladores, computabilidade) e conceitos fundamentais de linguagens formais: símbolo, alfabeto, cadeia (palavra), concatenação, fecho de Kleene, linguagem, sentença — com exemplos e quizzes
+> Fonte: `Aula_1_-_Introdução_e_Conceitos_Fundamentais.txt` (deck "Conceitos Fundamentais", Prof. Dr. Diego Abreu, Belém, xx de Agosto de 2025) e bloco de abertura do deck "Conceitos Básicos de Linguagens (Unidade I)" — slides 2–56, rotulados "Aula 1" no cabeçalho, porém contidos no arquivo `Aula_2_-_Linguagens_Formais_e_Gramática.txt`
+> Escopo: panorama da disciplina (ciência × engenharia × tecnologia, ciência da computação), motivação (autômatos, regex, compiladores, computabilidade) e conceitos fundamentais de linguagens formais: símbolo, alfabeto, cadeia (palavra), concatenação, fecho de Kleene, linguagem, sentença — com exemplos e quizzes. A continuação do mesmo deck (slides 57–106: gramáticas, reconhecedores, Hierarquia de Chomsky) está na nota "Autômatos — 02"
 
 ---
 
@@ -43,6 +43,9 @@ Um resultado científico precisa ser:
 | **Tecnologia** | Conjunto de ferramentas, técnicas e artefatos para resolver problemas: linguagens de programação, frameworks, computadores, redes, bancos de dados, IA aplicada |
 
 > "A ciência produz conhecimento, a engenharia transforma conhecimento em soluções e a tecnologia é parte do resultado e das ferramentas utilizadas."
+
+### Contexto do Curso
+**"Ciência, Engenharia e Tecnologia no Curso":** duas disciplinas focadas nos fundamentos da Ciência da Computação.
 
 ### O que é Ciência da Computação
 **"É a ciência que estuda os processos computacionais."** Investiga:

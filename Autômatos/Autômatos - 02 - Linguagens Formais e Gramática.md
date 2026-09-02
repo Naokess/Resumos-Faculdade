@@ -1,7 +1,8 @@
 # Autômatos — 02 · Linguagens Formais e Gramática
 
-> Fonte: `Aula_2_-_Linguagens_Formais_e_Gramática.txt` (slides 57–106 do deck, após a revisão da Aula 1) — Prof. Dr. Diego Abreu
+> Fonte: `Aula_2_-_Linguagens_Formais_e_Gramática.txt` (slides 57–106 do deck "Conceitos Básicos de Linguagens (Unidade I)", após a revisão da Aula 1) — Prof. Dr. Diego Abreu
 > Escopo: gramáticas (definição e exemplos), forma sentencial, derivação direta, derivação e derivação não-trivial, sentença, linguagem definida por gramática, gramáticas equivalentes, notações, exercícios, reconhecedores e Hierarquia de Chomsky — apenas o que consta no texto extraído
+> Ponte: os slides 2–56 do mesmo arquivo-fonte (símbolo, alfabeto, cadeia, convenções, concatenação, fecho de Kleene, linguagem/sentença, quizzes — rotulados "Aula 1") estão resumidos na nota "Autômatos — 01 · Introdução e Conceitos Fundamentais"
 
 ---
 

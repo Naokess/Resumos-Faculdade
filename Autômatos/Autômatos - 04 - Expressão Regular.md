@@ -76,7 +76,7 @@ Definição de gramática regular e sua relação com as linguagens regulares (c
 - **Expressão Regular (33–35):** definição de expressão regular e seus **operadores** (conteúdo em figura)
 - **Exemplos (35):** exemplos de expressões regulares
 - **Expressão e Conjuntos Regulares (36):** relação entre a notação de expressão e os conjuntos regulares
-- **Leis algébricas das expressões regulares (37):** propriedades algébricas (ex.: comutatividade/associatividade de certas operações, identidades com $\epsilon$ e $\emptyset$) — conteúdo em figura
+- **Leis algébricas das expressões regulares (37):** as propriedades/leis algébricas válidas para expressões regulares (conteúdo em figura — as leis específicas não aparecem no texto extraído)
 
 ## J. Exercícios: Expressão Regular (slides 38–54)
 

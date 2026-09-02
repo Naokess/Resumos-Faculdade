@@ -121,12 +121,12 @@ Trecho da execução registrada no notebook:
 
 ## 7. Previsão e avaliação
 
-Previsão com limiar: `y_pred = model.predict(X_teste)` e classe = `y_pred > 0.5` (probabilidade acima de 50% → classe 1/maligno). `y_pred` é um DataFrame de **143 linhas × 1 coluna**.
+Previsão com limiar: `previsoes = rede_neural.predict(X_teste)` e classe = `previsoes > 0.5` (probabilidade acima de 50% → classe 1/maligno). `previsoes` é um **array NumPy booleano** de **143 linhas × 1 coluna** (variáveis conforme o notebook: modelo `rede_neural`, previsões `previsoes`; `y_teste` é um DataFrame 143 × 1).
 
 ### 7.1 Acurácia
 
 ```python
-accuracy_score(y_teste, y_pred)
+accuracy_score(y_teste, previsoes)
 ```
 
 $$\text{Acurácia} = 0.916083916083916 \approx 91{,}61\%$$
@@ -134,7 +134,7 @@ $$\text{Acurácia} = 0.916083916083916 \approx 91{,}61\%$$
 ### 7.2 Matriz de confusão (execução atual registrada)
 
 ```python
-confusion_matrix(y_teste, y_pred)   →   [[54, 4], [8, 77]]
+confusion_matrix(y_teste, previsoes)   →   [[54, 4], [8, 77]]
 ```
 
 Legenda do próprio notebook: **linha = classe real, coluna = classe prevista**; 1ª linha/coluna = classe 0 (benigno), 2ª linha/coluna = classe 1 (maligno).
