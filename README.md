@@ -36,16 +36,38 @@ na estrutura de estudos pessoal. Na prática:
 ```
 faculdade/
 ├── README.md
+├── Autômatos/
+│   ├── Autômatos - 00 - Plano e Estrutura.md
+│   ├── Autômatos - 01 - Introdução e Conceitos Fundamentais.md
+│   ├── Autômatos - 02 - Linguagens Formais e Gramática.md
+│   ├── Autômatos - 03 - Autômatos Finitos.md
+│   ├── Autômatos - 04 - Expressão Regular.md
+│   ├── Autômatos - 05 - Transdutores e Autômatos com Pilha.md
+│   └── Autômatos - 06 - Máquinas de Turing.md
 ├── Deep Learning/
-│   └── Deep Learning - 01 - Redes Neurais Artificiais (Slides 11-57).md
-└── (próximas disciplinas...)
+│   ├── Deep Learning - 01 - Redes Neurais Artificiais (Slides 11-57).md
+│   ├── Deep Learning - 02 - Funções de Ativação (Colab).md
+│   └── Deep Learning - 03 - Classificação Binária - Breast Cancer (Colab).md
+├── Microprocessadores e Microcontroladores/
+│   ├── Microprocessadores e Microcontroladores - 01 - Introdução (2026).md
+│   ├── Microprocessadores e Microcontroladores - 02 - Arquitetura e Funcionamento da CPU (2025) p1.md
+│   └── Microprocessadores e Microcontroladores - 03 - Arquitetura e Funcionamento da CPU (2025) p2.md
+└── Paradigmas de Linguagem de Programação/
+    ├── Paradigmas de Linguagem de Programação - 01 - Apresentação.md
+    ├── Paradigmas de Linguagem de Programação - 02 - Motivação e Preliminares.md
+    ├── Paradigmas de Linguagem de Programação - 03 - Motivação e Preliminares (parte 2).md
+    ├── Paradigmas de Linguagem de Programação - 04 - Nomes, Variáveis e Escopo.md
+    └── Paradigmas de Linguagem de Programação - 05 - Leitura Complementar - Falhas Numéricas (BBC).md
 ```
 
 ## 📚 Disciplinas
 
 | Disciplina          | Status    |
 | ------------------- | --------- |
+| Autômatos           | Em andamento |
 | Deep Learning       | Em andamento |
+| Microprocessadores e Microcontroladores | Em andamento |
+| Paradigmas de Linguagem de Programação | Em andamento |
 
 ## 🤝 Contribuindo
 
